@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+font-size: 16px;
+}
+body{
+    width: 100%;
+    height: 100vh ;
+    background-color: rgb(240, 239, 255);
+    color: rgb(255, 255, 255);
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho{
+    display: flex;
+    background-color: rgb(53, 52, 51);
+    width: 100%;
+    padding: 1rem ;
+    justify-content: space-between;
+    align-items: center;
+}
+.navegacao{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem
+}
+.navegacao a{
+    color: white;
+    text-decoration: none;
+    padding: 0,5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.5;
+}
+
+.navegacao a:hover{
+    background-color: rgb(30, 68, 68);
+    text-decoration: none;
+    padding: 0,5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.5;
+}
+
+.conteudo-principal{
+    margin: 0 auto ;
+    padding: 0 20px;
+    max-width: 1200px;
+}
+
+.conteudo1{
+    display: flex;
+    background-color:grey;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 0.5rem;
+    width: 70%;
+    padding: 1.5rem;
+    margin: 2rem auto;
+}
+
+.conteudo2{
+    display: flex;
+    background-color:grey;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 0.5rem;
+    width: 70%;
+    padding: 1.5rem ;
+    margin: 2rem auto;
+}
+
+.imagem1{
+    display: flex;
+    background-color:grey;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 0.5rem;
+    width: 33%;
+    padding: 1.5rem 1rem;
+    margin: 2rem auto;
+    
+}
+
+.imagem2{
+    display: flex;
+    background-color:grey;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 0.5rem;
+    width: 33%;
+    padding: 1rem 0.7rem;
+    margin: 2rem auto;
+}
+.imagem3{
+    width: 95%;
+    margin: 1rem 0 0 0;
+}
+
+.imagem{
+    width: 95%;
+    margin: 01rem 0 0 0;
+
+}
+
+.projeto{
+    text-align: center;
+}
+
+footer{
+    background-color: rgb(53, 52, 51);
+    height: 4rem;
+    text-align: center;
+}
+@media (max-width: 768px){
+
+    .cabecalho{
+        flex-direction: column;
+        align-items: center;
+    }
+    .navegacao{
+        flex-direction: column;
+        }
+    }
+@media (max-width: 480px){
+
+    .cabecalho{
+        flex-direction: column;
+        align-items: center;
+    }
+    .navegacão{
+        flex-direction: column;
+    }
+}
